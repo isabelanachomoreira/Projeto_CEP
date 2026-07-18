@@ -2,3 +2,22 @@
 
 
 /*------Header------*/
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: var(--color-primary);
+}
+
+.container-nav-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation-header nav ul li a{
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+}
